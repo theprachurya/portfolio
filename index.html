@@ -1217,7 +1217,7 @@
                 <div class="omnibox">
                     <span class="material-symbols-rounded" style="color: var(--g-blue)">search</span>
                     <input type="text" id="omnibox-input"
-                        placeholder="Search across all projects & repositories (e.g. PageTurn, Saveur, Study Quest, Gemini, Supabase)..."
+                        placeholder="Search across all projects & repositories (e.g. PageTurn, Saveur, InkQuest, SightLine, VeriGate)..."
                         aria-label="Filter projects and repositories" />
                     <span class="omnibox-shortcut">Press /</span>
                 </div>
@@ -1270,6 +1270,10 @@
                                 Offline-First PWA · Realtime Sync
                             </span>
                             <div class="project-links">
+                                <a href="https://page-turn-seven.vercel.app" target="_blank" rel="noopener"
+                                    class="project-link-icon" title="Open PageTurn Live Site">
+                                    <span class="material-symbols-rounded">open_in_new</span>
+                                </a>
                                 <a href="https://github.com/theprachurya/PageTurn" target="_blank" rel="noopener"
                                     class="project-link-icon" title="View PageTurn Repository">
                                     <span class="material-symbols-rounded">code</span>
@@ -1302,10 +1306,7 @@
                             </div>
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Implemented cross-device realtime sync (Supabase Realtime) so reading position
-                                    resumes on another device, alongside CFI-precise highlighting/bookmarking, a
-                                    built-in dictionary popover, session analytics, and a service-worker-based PWA
-                                    shell.</span>
+                                <span>Implemented cross-device realtime sync (Supabase Realtime), an <strong>E-Ink Contrast</strong> canvas theme, 2-Page Spread layout with center spine crease, Focus Reading Ruler (<code>R</code>), a cross-book <code>/highlights</code> Hub with quote citation copy &amp; Markdown export, Read Aloud HUD controls, and goal compliance analytics.</span>
                             </div>
                         </div>
 
@@ -1325,51 +1326,50 @@
 
                 <!-- Project 2: Saveur -->
                 <article class="m3-card project-card span-5 tilt-card reveal-item" data-category="fullstack"
-                    data-keywords="saveur restaurant ordering platform javascript supabase postgresql rls vercel qa testing">
+                    data-keywords="saveur restaurant os kds floor map menu engineering supabase postgresql rls vercel">
                     <div class="card-content">
                         <div class="project-top">
                             <span class="project-badge">
                                 <span class="material-symbols-rounded"
                                     style="font-size: 15px; color: var(--g-green)">storefront</span>
-                                Dual-Workflow Platform
+                                KitchenOps &amp; Floor OS
                             </span>
                             <div class="project-links">
-                                <a href="https://github.com/theprachurya/saveur-restaurant-os" target="_blank"
+                                <a href="https://saveur-restaurant-os.vercel.app" target="_blank" rel="noopener"
+                                    class="project-link-icon" title="Open Saveur Live Site">
+                                    <span class="material-symbols-rounded">open_in_new</span>
+                                </a>
+                                <a href="https://github.com/theprachurya/Saveur" target="_blank"
                                     rel="noopener" class="project-link-icon" title="View Saveur Repository">
                                     <span class="material-symbols-rounded">code</span>
                                 </a>
                             </div>
                         </div>
 
-                        <h3 class="project-title">Saveur Restaurant Platform</h3>
-                        <p class="project-subtitle">Ordering, Inventory & Revenue Management OS</p>
+                        <h3 class="project-title">Saveur</h3>
+                        <p class="project-subtitle">KitchenOps KDS, Floor Map &amp; Deterministic Inventory OS</p>
 
                         <div class="arch-diagram" aria-label="Saveur Architecture">
-                            <span class="arch-node">Customer / Owner UI</span>
+                            <span class="arch-node">POS / Floor Map</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">Stock-Safe Guard</span>
+                            <span class="arch-node">Atomic Stock &amp; KDS</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">Postgres RLS</span>
+                            <span class="arch-node">COGS &amp; Menu Matrix</span>
                         </div>
 
                         <div class="project-desc">
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Built a browser-based restaurant management platform with separate customer and
-                                    owner workflows, including menu browsing, cart and ordering, order history, and
-                                    revenue/inventory tracking backed by a Supabase PostgreSQL data model with row-level
-                                    security.</span>
+                                <span>Engineered a multi-persona Restaurant OS featuring live KDS ticket aging timers, kitchen station routing, pinned allergy banners, 1-click 86 controls, an interactive 10-table floor map, and automated CSV supplier Purchase Order generation.</span>
                             </div>
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Implemented stock-safe ordering logic that blocks overselling, automatic low-stock
-                                    alerts, and a role-filtered notification feed; added an in-browser QA test page for
-                                    acceptance checks and deployed live on Vercel.</span>
+                                <span>Enforces zero-oversell atomic transactions, immutable unit-cost COGS ledger snapshots, a 2×2 Kasavana &amp; Smith Menu Engineering Matrix, and a sandboxed concurrency verification harness deployed live on Vercel.</span>
                             </div>
                         </div>
 
                         <div class="tech-stack">
-                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">ES Modules</span>
                             <span class="tech-pill">Supabase PostgreSQL</span>
                             <span class="tech-pill">RLS</span>
                             <span class="tech-pill">Vercel</span>
@@ -1381,44 +1381,44 @@
                     </div>
                 </article>
 
-                <!-- Project 3: Study Quest -->
+                <!-- Project 3: InkQuest -->
                 <article class="m3-card project-card span-12 tilt-card reveal-item" data-category="ai fullstack"
-                    data-keywords="study quest next.js 16 typescript mongodb gemini llm fullcalendar markmap pomodoro ambient ics">
+                    data-keywords="inkquest study-quest next.js 16 typescript mongodb gemini sm2 flashcards anki markmap pomodoro ics">
                     <div class="card-content">
                         <div class="project-top">
                             <span class="project-badge">
                                 <span class="material-symbols-rounded"
                                     style="font-size: 15px; color: var(--g-red)">auto_awesome</span>
-                                Unified Study & Focus Suite
+                                Kinetic AI Study &amp; Recall Suite
                             </span>
                             <div class="project-links">
-                                <a href="https://github.com/theprachurya/study-quest" target="_blank"
-                                    rel="noopener" class="project-link-icon" title="View study-quest Repository">
+                                <a href="https://github.com/theprachurya/InkQuest" target="_blank"
+                                    rel="noopener" class="project-link-icon" title="View InkQuest Repository">
                                     <span class="material-symbols-rounded">code</span>
                                 </a>
                             </div>
                         </div>
 
-                        <h3 class="project-title">Study Quest</h3>
-                        <p class="project-subtitle">AI Study Planner, Mind Maps, Focus Timer & Ambient Companion</p>
+                        <h3 class="project-title">InkQuest</h3>
+                        <p class="project-subtitle">AI Study Planner, SM-2 Flashcard Studio, Mind Maps &amp; Focus Timer</p>
 
-                        <div class="arch-diagram" aria-label="Study Quest Architecture">
+                        <div class="arch-diagram" aria-label="InkQuest Architecture">
                             <span class="arch-node"><span class="material-symbols-rounded"
-                                    style="font-size:14px;color:var(--g-red)">psychology</span>Gemini + Deterministic Fallback</span>
+                                    style="font-size:14px;color:var(--g-red)">psychology</span>Gemini + Deterministic Scheduler</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">Next.js 16 API + NextAuth</span>
+                            <span class="arch-node">SM-2 Recall + Persistent Mentor</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">MongoDB / Local JSON + FullCalendar</span>
+                            <span class="arch-node">MongoDB / Local JSON + Markmap</span>
                         </div>
 
                         <div class="project-desc">
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Built a unified study workspace combining notebook-centered Gemini plan generation (with weighted difficulty, priority, and exam-proximity fallbacks), interactive FullCalendar views, persisted session completion tracking, subject hour breakdowns, and `.ics` calendar export.</span>
+                                <span>Built an AI study planner generating balanced multi-subject timetables grounded in syllabus notes, weighted by priority, difficulty, and exam countdowns, alongside FullCalendar scheduling and RFC 5545 <code>.ics</code> export.</span>
                             </div>
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Integrated Markmap mind maps, notebook-context AI Q&amp;A, a Pomodoro focus timer with persistent ambient soundscapes (Web Audio noise + audio loops) and spoken alerts, mood journaling, and 28-day consistency analytics.</span>
+                                <span>Features an interactive <strong>SM-2 Spaced Repetition Flashcard Deck</strong> with Anki <code>.tsv</code> export, persistent AI Tutor Q&amp;A history, Markmap topic merging, drift-free Pomodoro + procedural soundscapes, and local-calendar streak analytics.</span>
                             </div>
                         </div>
 
@@ -1427,7 +1427,7 @@
                             <span class="tech-pill">TypeScript</span>
                             <span class="tech-pill">MongoDB</span>
                             <span class="tech-pill">Google Gemini API</span>
-                            <span class="tech-pill">FullCalendar</span>
+                            <span class="tech-pill">SM-2 + FullCalendar</span>
                             <button class="inspect-btn" onclick="openInspector('studyquest')">
                                 System Specs <span class="material-symbols-rounded"
                                     style="font-size:16px">open_in_new</span>
@@ -1436,28 +1436,27 @@
                     </div>
                 </article>
 
-                <!-- Project 4: Reliability-Aware AV Deepfake Detection -->
+                <!-- Project 4: VeriGate -->
                 <article class="m3-card project-card span-6 tilt-card reveal-item" data-category="ai offline"
-                    data-keywords="av-deepfake-reliability pytorch audio-visual deepfake detection multimodal fusion calibration">
+                    data-keywords="verigate av-deepfake-reliability pytorch audio-visual deepfake detection multimodal fusion sha256 timeline">
                     <div class="card-content">
                         <div class="project-top">
                             <span class="project-badge">
                                 <span class="material-symbols-rounded"
                                     style="font-size: 15px; color: var(--g-yellow)">science</span>
-                                Multimodal ML Research
+                                Multimodal Forensic ML
                             </span>
                             <div class="project-links">
-                                <a href="https://github.com/theprachurya/av-deepfake-reliability" target="_blank"
-                                    rel="noopener" class="project-link-icon" title="View av-deepfake-reliability on GitHub">
+                                <a href="https://github.com/theprachurya/VeriGate" target="_blank"
+                                    rel="noopener" class="project-link-icon" title="View VeriGate on GitHub">
                                     <span class="material-symbols-rounded">code</span>
                                 </a>
                             </div>
                         </div>
-                        <h3 class="project-title">av-deepfake-reliability</h3>
-                        <p class="project-subtitle">Reliability-Aware Audio-Visual Deepfake Detection</p>
+                        <h3 class="project-title">VeriGate</h3>
+                        <p class="project-subtitle">Reliability-Gated Audio-Visual Deepfake Forensics</p>
                         <div class="project-desc">
-                            <p>PyTorch multimodal detector estimating per-window visual/audio modality reliability with
-                                identity-disjoint manifests, calibration, degradation suites, and a local clip-review UI.</p>
+                            <p>PyTorch multimodal forensic system scoring sliding 2s windows with quality-driven modality gates (<em>w<sub>v</sub></em>, <em>w<sub>a</sub></em>), Laplacian blur &amp; SNR telemetry, interactive video timeline seeking, and SHA-256 chain-of-custody verification.</p>
                         </div>
                         <div class="tech-stack">
                             <span class="tech-pill">Python</span>
@@ -1471,9 +1470,9 @@
                     </div>
                 </article>
 
-                <!-- Project 5: Smart Road Safety & Blind Spot Vision -->
+                <!-- Project 5: SightLine -->
                 <article class="m3-card project-card span-6 tilt-card reveal-item" data-category="ai fullstack"
-                    data-keywords="road-safety-vision computer vision yolov8 bytetrack midas fastapi react adas">
+                    data-keywords="sightline road-safety-vision computer vision yolov8 bytetrack midas fastapi react adas radar">
                     <div class="card-content">
                         <div class="project-top">
                             <span class="project-badge">
@@ -1482,18 +1481,17 @@
                                 Real-Time Computer Vision
                             </span>
                             <div class="project-links">
-                                <a href="https://github.com/theprachurya/road-safety-vision" target="_blank"
+                                <a href="https://github.com/theprachurya/SightLine" target="_blank"
                                     rel="noopener" class="project-link-icon"
-                                    title="View road-safety-vision on GitHub">
+                                    title="View SightLine on GitHub">
                                     <span class="material-symbols-rounded">code</span>
                                 </a>
                             </div>
                         </div>
-                        <h3 class="project-title">road-safety-vision</h3>
-                        <p class="project-subtitle">Road Safety &amp; Blind-Spot Simulation Pipeline</p>
+                        <h3 class="project-title">SightLine</h3>
+                        <p class="project-subtitle">AI ADAS, 2D Spatial Radar &amp; Blind-Spot Telemetry</p>
                         <div class="project-desc">
-                            <p>FastAPI + React driver-assistance simulation combining YOLOv8 detection, ByteTrack tracking,
-                                optical flow, relative MiDaS depth, WebSocket telemetry, and PDF session reports.</p>
+                            <p>FastAPI + React driver-assistance simulation combining YOLOv8, ByteTrack, optical flow, relative MiDaS depth, a 2D bird&apos;s-eye spatial radar HUD, deterministic synthetic dashcam scenarios, Driver Safety Score, and CSV/PDF reporting.</p>
                         </div>
                         <div class="tech-stack">
                             <span class="tech-pill">FastAPI</span>
@@ -1869,15 +1867,21 @@
     </div>
 
     <script>
-        // 1. THEME TOGGLE
+        // 1. PERSISTENT THEME TOGGLE
         const htmlEl = document.documentElement;
         const themeBtn = document.getElementById('theme-toggle');
         const themeIcon = document.getElementById('theme-icon');
+        const savedTheme = localStorage.getItem('portfolio_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+            htmlEl.setAttribute('data-theme', savedTheme);
+            themeIcon.textContent = savedTheme === 'dark' ? 'light_mode' : 'dark_mode';
+        }
 
         themeBtn.addEventListener('click', () => {
             const current = htmlEl.getAttribute('data-theme');
             const next = current === 'dark' ? 'light' : 'dark';
             htmlEl.setAttribute('data-theme', next);
+            localStorage.setItem('portfolio_theme', next);
             themeIcon.textContent = next === 'dark' ? 'light_mode' : 'dark_mode';
         });
 
@@ -2072,41 +2076,41 @@
             pageturn: {
                 title: "PageTurn — System Architecture",
                 points: [
-                    "<strong>Offline-First Storage Engine:</strong> Caches full EPUB binaries locally inside browser IndexedDB so books open instantaneously without network dependency.",
-                    "<strong>Deterministic Action Queue:</strong> Queues highlights, CFI bookmark coordinates, and reading progress mutations while offline and syncs to Supabase upon reconnection.",
-                    "<strong>Cross-Device Realtime Sync:</strong> Uses Supabase Realtime channels to resume reading position across devices, paired with a built-in dictionary popover, session analytics, and a PWA service worker shell."
+                    "<strong>Offline-First Storage &amp; Sync:</strong> Caches full EPUB binaries in IndexedDB (LRU cap + magic-byte checks) and replays offline highlight/progress mutations via FIFO LWW sync queues.",
+                    "<strong>Ergonomic Reader Engine:</strong> Supports Light, Warm Sepia, E-Ink Contrast, and Obsidian Dark canvases, 2-Page Spread mode with spine gutter shading, and a keyboard/pointer Focus Reading Ruler.",
+                    "<strong>Cross-Book Knowledge Hub:</strong> Includes `/highlights` library search, one-click formatted quote citations, Read Aloud HUD controls, goal compliance analytics, and 47 automated tests."
                 ]
             },
             saveur: {
                 title: "Saveur — System Architecture",
                 points: [
-                    "<strong>Role-Segregated Workflows:</strong> Separate customer and restaurant owner interfaces covering menu browsing, cart/ordering, order history, and revenue/inventory tracking.",
-                    "<strong>Stock-Safe Transaction Guard:</strong> Blocks overselling at checkout, triggers automatic low-stock alerts, and updates a role-filtered notification feed.",
-                    "<strong>Database & Verification:</strong> Backed by a Supabase PostgreSQL schema with Row-Level Security (RLS) and an in-browser QA test page for acceptance checks deployed on Vercel."
+                    "<strong>KitchenOps KDS &amp; Floor OS:</strong> Multi-persona POS, interactive 10-table restaurant floor map, 1-second KDS aging timers, kitchen station routing, pinned allergen banners, and 1-click 86 toggles.",
+                    "<strong>Deterministic Ledger &amp; COGS Snapshots:</strong> Blocks overselling atomically, freezes historical unitCost onto ledger movements, generates CSV supplier POs, and renders a 2×2 Menu Engineering Matrix.",
+                    "<strong>Sandboxed Concurrency Verification:</strong> Runs isolated concurrency stress tests without polluting live kitchen data and supports Supabase PostgreSQL RLS sync."
                 ]
             },
             studyquest: {
-                title: "Study Quest — System Architecture",
+                title: "InkQuest — System Architecture",
                 points: [
-                    "<strong>Adaptive Planning Pipeline:</strong> Combines Gemini structured JSON generation with a deterministic fallback weighted by priority, difficulty, exam date, and topics.",
-                    "<strong>Dual-Mode Persistence:</strong> Runs zero-config locally via an atomic JSON store and scales to MongoDB Atlas on Vercel with NextAuth authentication.",
-                    "<strong>Unified Focus & Export Suite:</strong> Includes persisted block completion, subject-hour analytics, RFC 5545 .ics calendar export, Markmap mind maps, AI Q&amp;A, and persistent ambient soundscapes."
+                    "<strong>Adaptive Planning &amp; Recall:</strong> Combines Gemini generation with deterministic difficulty/priority/exam balancing plus syllabus source-note grounding and exam countdown badges.",
+                    "<strong>SM-2 Flashcards &amp; Persistent Tutor:</strong> Auto-builds active-recall decks with Anki `.tsv` export alongside persistent AI Mentor Q&amp;A history and Markmap topic merging.",
+                    "<strong>Deep Focus &amp; Analytics:</strong> Drift-free Pomodoro engine, procedural ambient soundscapes, RFC 5545 `.ics` export, mood journaling, and local-calendar streak heatmaps."
                 ]
             },
             deepfake: {
-                title: "av-deepfake-reliability — System Architecture",
+                title: "VeriGate — System Architecture",
                 points: [
-                    "<strong>Reliability-Gated Fusion:</strong> Learns per-window visual and audio reliability weights alongside cross-modal sync and quality cues.",
-                    "<strong>Leakage-Resistant Splits:</strong> Identity-disjoint and cross-manipulation manifests with calibration, degradation stress tests, and unit tests.",
-                    "<strong>Local Review Interface:</strong> Ships a single-clip evaluation service and browser review interface for trained checkpoints."
+                    "<strong>Reliability-Gated Fusion:</strong> Learns per-window visual and audio weights (<em>w<sub>v</sub></em>, <em>w<sub>a</sub></em>) conditioned on quality proxies (blur, face rate, VAD, SNR).",
+                    "<strong>Multi-Window Forensic Studio:</strong> Scores sliding 2-second clip windows linked to clickable video-seek timelines and SHA-256 chain-of-custody verification.",
+                    "<strong>Leakage-Resistant Evaluation:</strong> Enforces identity-disjoint manifests, cross-manipulation splits, calibration diagnostics, and downloadable JSON/print forensic reports."
                 ]
             },
             roadsafety: {
-                title: "road-safety-vision — System Architecture",
+                title: "SightLine — System Architecture",
                 points: [
-                    "<strong>Multi-Stage CV Pipeline:</strong> FastAPI runner executing fine-tuned YOLOv8n detection, ByteTrack ID tracking, optical flow, and relative MiDaS depth.",
-                    "<strong>Heuristic Risk Engine:</strong> Computes time-to-collision indicators, approach rates, and simulated left/right camera zones with alert cooldowns.",
-                    "<strong>Live Telemetry Dashboard:</strong> Streams MJPEG frames and WebSocket state to a React/TypeScript UI with SQLite history and PDF reporting."
+                    "<strong>Multi-Stage CV Pipeline:</strong> FastAPI runner executing YOLOv8n detection, ByteTrack ID tracking, optical flow, and relative MiDaS depth estimation.",
+                    "<strong>Interactive Spatial ADAS Radar:</strong> Projects tracked hazards onto a 2D bird&apos;s-eye radar HUD with blind-spot cones, TTC alerts, Driver Safety Score, and synthetic scenario feeds.",
+                    "<strong>Full Telemetry History:</strong> Streams MJPEG frames and WebSocket state to React with SQLite cleanup, CSV exports, and PDF session reports."
                 ]
             }
         };
@@ -2125,6 +2129,9 @@
         modal.addEventListener('click', (e) => {
             if (e.target === modal) closeInspector();
         });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('open')) closeInspector();
+        });
 
         // 7. COMPLETE PUBLIC REPOSITORIES DIRECTORY (@theprachurya)
         const langColors = {
@@ -2141,53 +2148,53 @@
         const verifiedRepositories = [
             {
                 name: "PageTurn",
-                description: "Offline-first personal EPUB reader, library manager, and reading habit tracker built with Next.js 16, Supabase, and IndexedDB.",
+                description: "Offline-first EPUB reader, cross-book highlights hub, E-Ink mode & reading habit tracker (Next.js 16, Supabase, IndexedDB).",
                 html_url: "https://github.com/theprachurya/PageTurn",
                 language: "TypeScript",
                 topics: ["nextjs", "typescript", "supabase", "epub", "pwa", "indexeddb"],
                 stargazers_count: 1,
                 forks_count: 0,
-                updated_at: "2026-11-25T09:42:45Z"
+                updated_at: "2026-12-01T19:00:00Z"
             },
             {
-                name: "saveur-restaurant-os",
-                description: "Deterministic recipe-aware restaurant ordering OS, Kitchen Display System, and double-entry inventory ledger.",
-                html_url: "https://github.com/theprachurya/saveur-restaurant-os",
-                language: "HTML",
-                topics: ["restaurant-os", "inventory-management", "supabase", "postgresql", "javascript"],
+                name: "Saveur",
+                description: "KitchenOps KDS, interactive floor map, smart supplier POs, Kasavana & Smith menu engineering & atomic inventory ledger.",
+                html_url: "https://github.com/theprachurya/Saveur",
+                language: "JavaScript",
+                topics: ["restaurant-os", "kds", "inventory-management", "supabase", "postgresql", "javascript"],
                 stargazers_count: 0,
                 forks_count: 0,
-                updated_at: "2026-11-25T09:42:47Z"
+                updated_at: "2026-12-01T19:15:00Z"
             },
             {
-                name: "study-quest",
-                description: "Notebook-centered AI study planner, mind maps, Q&A, Pomodoro timer, ambient soundscapes, and streak analytics.",
-                html_url: "https://github.com/theprachurya/study-quest",
+                name: "InkQuest",
+                description: "Kinetic AI study planner, SM-2 spaced-repetition flashcards with Anki export, Markmap knowledge graphs & Pomodoro timer.",
+                html_url: "https://github.com/theprachurya/InkQuest",
                 language: "TypeScript",
-                topics: ["nextjs", "typescript", "mongodb", "gemini-api", "study-planner", "pomodoro"],
+                topics: ["nextjs", "typescript", "mongodb", "gemini-api", "spaced-repetition", "pomodoro"],
                 stargazers_count: 0,
                 forks_count: 0,
-                updated_at: "2026-12-01T18:00:00Z"
+                updated_at: "2026-12-01T19:30:00Z"
             },
             {
-                name: "road-safety-vision",
-                description: "Smart road safety and blind-spot simulation using YOLOv8, ByteTrack, optical flow, MiDaS depth, FastAPI, and React.",
-                html_url: "https://github.com/theprachurya/road-safety-vision",
+                name: "SightLine",
+                description: "AI ADAS & blind-spot telemetry with YOLOv8, ByteTrack, optical flow, MiDaS depth, 2D spatial radar & synthetic scenarios.",
+                html_url: "https://github.com/theprachurya/SightLine",
                 language: "Python",
                 topics: ["computer-vision", "yolov8", "bytetrack", "midas", "fastapi", "react"],
                 stargazers_count: 0,
                 forks_count: 0,
-                updated_at: "2026-11-11T09:38:29Z"
+                updated_at: "2026-12-01T19:35:00Z"
             },
             {
-                name: "av-deepfake-reliability",
-                description: "Reliability-aware multimodal audio-visual deepfake detection with calibrated fusion and degradation evaluation.",
-                html_url: "https://github.com/theprachurya/av-deepfake-reliability",
+                name: "VeriGate",
+                description: "Reliability-gated audio-visual deepfake detection with sliding window forensics, calibration & SHA-256 verification.",
+                html_url: "https://github.com/theprachurya/VeriGate",
                 language: "Python",
                 topics: ["deepfake-detection", "pytorch", "audio-visual", "multimodal-learning"],
                 stargazers_count: 0,
                 forks_count: 0,
-                updated_at: "2026-11-02T19:18:03Z"
+                updated_at: "2026-12-01T19:40:00Z"
             },
             {
                 name: "portfolio",

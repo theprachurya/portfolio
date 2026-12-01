@@ -1,6 +1,6 @@
 # Prachurya's Portfolio
 
-A responsive, static portfolio for selected software projects, GitHub activity, and contact links. PageTurn is the featured project. Motion includes a staggered hero entrance, scroll reveals, and subtle hover feedback, with reduced-motion support. The GitHub widget reads public profile and repository stats from the GitHub REST API and caches them in the browser for one hour.
+A responsive, static portfolio showcasing selected full-stack, computer vision, and multimodal ML projects (`PageTurn`, `Saveur`, `InkQuest`, `SightLine`, and `VeriGate`). Features include persistent dark/light theme preferences, omnibox filtering, Escape-dismissible architecture inspector dialogs, and live GitHub REST API repository synchronization cached cleanly in `localStorage`.
 
 ## Run locally
 
