@@ -1383,13 +1383,13 @@
 
                 <!-- Project 3: InkQuest -->
                 <article class="m3-card project-card span-12 tilt-card reveal-item" data-category="ai fullstack"
-                    data-keywords="inkquest study-quest next.js 16 typescript mongodb gemini sm2 flashcards anki markmap pomodoro ics">
+                    data-keywords="inkquest study-quest next.js 16 typescript mongodb gemini rag pdf docx quiz assignments gpa sm2 flashcards anki markmap pomodoro ics">
                     <div class="card-content">
                         <div class="project-top">
                             <span class="project-badge">
                                 <span class="material-symbols-rounded"
                                     style="font-size: 15px; color: var(--g-red)">auto_awesome</span>
-                                Kinetic AI Study &amp; Recall Suite
+                                Student OS &amp; Active-Recall AI Platform
                             </span>
                             <div class="project-links">
                                 <a href="https://github.com/theprachurya/InkQuest" target="_blank"
@@ -1400,25 +1400,25 @@
                         </div>
 
                         <h3 class="project-title">InkQuest</h3>
-                        <p class="project-subtitle">AI Study Planner, SM-2 Flashcard Studio, Mind Maps &amp; Focus Timer</p>
+                        <p class="project-subtitle">Student Command Center, PDF/DOCX RAG Tutor, Practice Quizzes, GPA Predictor &amp; SM-2 Flashcards</p>
 
                         <div class="arch-diagram" aria-label="InkQuest Architecture">
                             <span class="arch-node"><span class="material-symbols-rounded"
-                                    style="font-size:14px;color:var(--g-red)">psychology</span>Gemini + Deterministic Scheduler</span>
+                                    style="font-size:14px;color:var(--g-red)">psychology</span>PDF/DOCX Syllabus + RAG</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">SM-2 Recall + Persistent Mentor</span>
+                            <span class="arch-node">Quiz + SM-2 + GPA Predictor</span>
                             <span class="arch-arrow">→</span>
-                            <span class="arch-node">MongoDB / Local JSON + Markmap</span>
+                            <span class="arch-node">MongoDB / Local JSON + BYOK Gemini</span>
                         </div>
 
                         <div class="project-desc">
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Built an AI study planner generating balanced multi-subject timetables grounded in syllabus notes, weighted by priority, difficulty, and exam countdowns, alongside FullCalendar scheduling and RFC 5545 <code>.ics</code> export.</span>
+                                <span>Built an end-to-end <strong>Student Operating System</strong> featuring a daily Today Command Center, PDF/DOCX/TXT syllabus ingestion with citation-backed RAG Mentor Q&amp;A, adaptive missed-session rescheduling, FullCalendar timelines, and RFC 5545 <code>.ics</code> export.</span>
                             </div>
                             <div class="project-desc-item">
                                 <span class="material-symbols-rounded">check_circle</span>
-                                <span>Features an interactive <strong>SM-2 Spaced Repetition Flashcard Deck</strong> with Anki <code>.tsv</code> export, persistent AI Tutor Q&amp;A history, Markmap topic merging, drift-free Pomodoro + procedural soundscapes, and local-calendar streak analytics.</span>
+                                <span>Combines a <strong>Practice Quiz Studio</strong> (exporting missed questions to SM-2 Flashcards + Anki <code>.tsv</code>), Assignments &amp; Deadlines Board, Weighted Final Score &amp; GPA Predictor (4.0/10.0), Markmap graphs, subject-linked Pomodoro, and 1-click Live Student Demo.</span>
                             </div>
                         </div>
 
@@ -1426,8 +1426,8 @@
                             <span class="tech-pill">Next.js 16</span>
                             <span class="tech-pill">TypeScript</span>
                             <span class="tech-pill">MongoDB</span>
-                            <span class="tech-pill">Google Gemini API</span>
-                            <span class="tech-pill">SM-2 + FullCalendar</span>
+                            <span class="tech-pill">Google Gemini (BYOK)</span>
+                            <span class="tech-pill">PDF/DOCX RAG + SM-2</span>
                             <button class="inspect-btn" onclick="openInspector('studyquest')">
                                 System Specs <span class="material-symbols-rounded"
                                     style="font-size:16px">open_in_new</span>
@@ -2090,11 +2090,11 @@
                 ]
             },
             studyquest: {
-                title: "InkQuest — System Architecture",
+                title: "InkQuest — Student OS Architecture",
                 points: [
-                    "<strong>Adaptive Planning &amp; Recall:</strong> Combines Gemini generation with deterministic difficulty/priority/exam balancing plus syllabus source-note grounding and exam countdown badges.",
-                    "<strong>SM-2 Flashcards &amp; Persistent Tutor:</strong> Auto-builds active-recall decks with Anki `.tsv` export alongside persistent AI Mentor Q&amp;A history and Markmap topic merging.",
-                    "<strong>Deep Focus &amp; Analytics:</strong> Drift-free Pomodoro engine, procedural ambient soundscapes, RFC 5545 `.ics` export, mood journaling, and local-calendar streak heatmaps."
+                    "<strong>Syllabus &amp; Course Materials RAG:</strong> Extracts text cleanly from uploaded PDF (pdf-parse), DOCX (mammoth), and Markdown handouts into searchable chunks for grounded Mentor citations and adaptive exam countdown schedules.",
+                    "<strong>Active Recall, Quizzes &amp; Academic Planning:</strong> Generates practice quizzes that feed missed concepts straight into SM-2 Flashcards (+ Anki `.tsv`), pairs with an Assignments &amp; Deadlines Board, Weighted Grade/GPA Predictor (4.0 &amp; 10.0 scales), and adaptive missed-block rescheduling.",
+                    "<strong>Zero-Friction Persistence &amp; BYOK AI:</strong> Runs 100% offline/locally via deterministic engines and atomic JSON storage, scales cleanly to MongoDB Atlas, supports personal BYOK Gemini keys + shared daily rate limits, and provides a 1-click Live Student Demo."
                 ]
             },
             deepfake: {
@@ -2168,13 +2168,13 @@
             },
             {
                 name: "InkQuest",
-                description: "Kinetic AI study planner, SM-2 spaced-repetition flashcards with Anki export, Markmap knowledge graphs & Pomodoro timer.",
+                description: "Full-stack Student OS & AI study platform: Today Command Center, PDF/DOCX syllabus & RAG tutor, practice quizzes, SM-2 flashcards, assignments board, GPA predictor & BYOK Gemini.",
                 html_url: "https://github.com/theprachurya/InkQuest",
                 language: "TypeScript",
-                topics: ["nextjs", "typescript", "mongodb", "gemini-api", "spaced-repetition", "pomodoro"],
+                topics: ["nextjs", "typescript", "mongodb", "gemini-api", "rag", "spaced-repetition", "pomodoro"],
                 stargazers_count: 0,
                 forks_count: 0,
-                updated_at: "2026-12-01T19:30:00Z"
+                updated_at: "2026-12-02T09:30:00Z"
             },
             {
                 name: "SightLine",
